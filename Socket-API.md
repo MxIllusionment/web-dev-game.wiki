@@ -20,6 +20,15 @@ Contents:
 }
 ```
 
+When a chat message is sent on a socket, in either lobby or game room, the client sends the following:
+Event: ```chat message```
+Contents:
+```
+{
+  message: text of message
+}
+```
+
 When a chat message is broadcast to a room, the server sends the following:
 Event: ```chat message```
 Contents:
@@ -29,6 +38,7 @@ Contents:
    message: text of message
    id: unique UUID of message for React keying
 }
+```
 
 ***
 
