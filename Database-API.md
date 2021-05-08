@@ -135,7 +135,7 @@ Receive: Array of game history data
   timestamp(Date Object): A timestamp of when the game was played
 }
 ```
-* /api/users/gamehistory/:id - POST 
+* /api/users/gamehistory/:id - POST  
 Send: 
 ```
 {
