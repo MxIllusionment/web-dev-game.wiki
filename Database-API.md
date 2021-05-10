@@ -8,6 +8,7 @@ Receive:
 {
   username
   email
+  avatar
   _id
 }
 ```
@@ -26,6 +27,7 @@ Receive:
 {
   username
   email
+  avatar
   _id
 }
 ```
@@ -160,7 +162,6 @@ Client requests the avatar string that's saved for their avatar. Using req.body.
 Send: 
 ```
 {
-  _id
   avatar(String): id of the avatar.
 }
 ```
