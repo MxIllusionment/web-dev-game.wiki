@@ -149,3 +149,20 @@ Send:
 }
 ```
 Receive: N/A
+
+***
+
+## User Avatar API
+
+Client requests the avatar string that's saved for their avatar. Using req.body.avatar
+
+* /api/users/avatar/:id - POST  
+Send: 
+```
+{
+  _id
+  avatar(String): id of the avatar.
+}
+```
+Receive: N/A
+
