@@ -62,6 +62,10 @@ Contents:
 }
 ```
 
+If a challenger wishes to withdraw a challenge, their client will send:
+Event: ```withdraw challenge```
+Contents: N/A
+
 The server will then emit an event to the target:
 Event: ```challenge```
 Contents:
