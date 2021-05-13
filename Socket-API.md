@@ -125,6 +125,7 @@ Contents:
          playerStates: array of player game state
             {
                username: username of this player
+               avatar: avatar string of this player
                score: final score (null except on game over)
                funding: # of funding points
                fep: # of front end points
