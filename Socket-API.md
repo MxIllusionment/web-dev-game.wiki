@@ -116,7 +116,7 @@ Event: ```next turn```
 Contents:
 ```
 {
-   yourTurn: true/false
+   currentPlayer: username of current player
    gameState: object with current game state
       {
          turn: # count of current turn
